@@ -1,6 +1,6 @@
 Wow, that was a lot of information today. I'm slowly working through the Open Science chapter again and following links to see what's out there.
 
-It's challenging to think about how to make clinical research and health programs data management more 'open source', because we are often bound by good clinical practices (ICH-GCP) and HIPAA (or other similar governance such as POPI in RSA). But first steps don't have to be making data open, it could be making policies, procedures and best practices more accessible and implementable.
+It's challenging to think about how to make clinical research and health programs data management more 'open source', because we are often bound by good clinical practices [(ICH-GCP)](https://www.ich.org/) and HIPAA (or other similar governance such as POPI in RSA). But first steps don't have to be making data open, it could be making policies, procedures and best practices more accessible and implementable.
 
 
 Bud: Learning new technologies is fun. Working in them will help me pick them up faster. 
