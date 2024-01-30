@@ -9,5 +9,7 @@ Thorn: That pesky PHI!
 Additional: putting these here for future reference...
 
 https://kylebarron.dev/stata_kernel/, https://kylebarron.dev/stata_kernel/getting_started/
+
 https://www.stata.com/stata-news/news36-3/pystata-and-jupyter-notebook/
+
 https://quantecon.github.io/2021-workshop-rsit/week2/session7/stata-and-jupyter.html
