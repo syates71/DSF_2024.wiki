@@ -3,4 +3,4 @@ Data Management Plans are one of my favorite subjects, but i admit i'm not stric
 Bud: I need to review current SOPs (some required by our funding agencies and some not) to ensure they're up to date and refelct current practices.
 Thorn: I really need to write that DMP (started in the PHC repository I'm creating).
 
-Additional Thoughts: C-DISC is one way to compile data at the end of a clinical trial to make it sharable across platforms for others to use. Some funders require data to be converted to C-DISC and posted ([C-DISC] (https://www.cdisc.org/))
+Additional Thoughts: [C-DISC](https://www.cdisc.org/) is one way (I was trained) to compile data at the end of a clinical trial to make it sharable across platforms for others to use. Some funders require data to be converted to C-DISC and posted once a study is final and published. However, i wonder if it is enforced, or if datasets of any file type are now posted with maybe a data dictionary for general use?
