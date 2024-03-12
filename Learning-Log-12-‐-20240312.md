@@ -6,4 +6,4 @@ Bud: I'm really glad that UA has a resource to help people visualize their data.
 
 Thorn: I like Excel, i think it's a great tool- but i should probably expand my horizons.
 
-Thoughts: As always, any technology implemented has to be accessible to those who will inherit it.
+Thoughts: As always, any technology implemented has to be accessible to those who will inherit it. Another thought, i'm not sue i'm happy with using a tool to analyze my data for me. At the inception of the project i should have identified the data i need, collected it correctly, and had a statistical analysis plan where i had already decided how i was going to analyze the data. in clinical trials, it's too expensive for fishing expeditions.
